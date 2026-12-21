@@ -1,0 +1,24 @@
+EXPERIMENT 4 – COLLABORATE VIA FORKS AND PULL REQUESTS
+
+Project Name: Student Management System
+
+Description:
+The Student Management System is a simple project used to manage student information efficiently.
+
+Features:
+1. Add student details.
+2. View student information.
+3. Update student records.
+4. Delete student records.
+5. Manage student data efficiently.
+
+Technologies Used:
+- Git
+- GitHub
+- VS Code
+
+Objective:
+To understand GitHub collaboration using forks, branches, commits, and pull requests.
+
+Conclusion:
+This project demonstrates how developers can collaborate using GitHub and contribute changes through pull requests.
